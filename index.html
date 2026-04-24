@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 6: Word Association Challenge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        .write-line {
+            border-bottom: 1px solid #94a3b8;
+            height: 1.5rem;
+            width: 100%;
+            display: inline-block;
+        }
+
+        /* Semantic Web Lines */
+        .web-line-h { width: 40px; height: 2px; background-color: #cbd5e1; }
+        .web-line-v { width: 2px; height: 30px; background-color: #cbd5e1; margin: 0 auto; }
+
+        @media print {
+            @page { size: A4 portrait; margin: 12mm; }
+            body { background-color: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 10.5pt; }
+            .print-hide { display: none !important; }
+            .shadow-lg { box-shadow: none !important; border: 1px solid #e2e8f0 !important; }
+            .page-break { page-break-before: always; }
+            .avoid-break { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="py-6 px-4 md:px-8 max-w-4xl mx-auto">
+
+    <!-- Screen UI (Hidden on Print) -->
+    <div class="print-hide text-center py-5 bg-slate-800 text-white shadow-md mb-8 rounded-xl px-4 border-t-4 border-sky-500">
+        <h1 class="text-xl font-bold mb-1">Word Association Challenge</h1>
+        <p class="text-slate-300 text-sm mb-4">Printable A4 worksheet (2 Pages) based on cognitive vocabulary networks.</p>
+        <button onclick="window.print()" class="bg-sky-600 hover:bg-sky-500 text-white font-bold py-2 px-6 rounded-full shadow-lg transition-colors tracking-widest uppercase text-sm">
+            🖨️ Print Worksheet
+        </button>
+    </div>
+
+    <!-- WORKSHEET PAGE 1 -->
+    <div class="bg-white p-8 md:p-10 shadow-lg rounded-xl border border-slate-200">
+        
+        <!-- Header -->
+        <div class="flex justify-between items-end border-b-2 border-slate-800 pb-4 mb-6">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-900 serif">Vocabulary Networks</h1>
+                <p class="text-sky-600 font-bold tracking-widest uppercase text-xs mt-1">Unit 6: The Psychology of Words</p>
+            </div>
+            <div class="text-right space-y-2">
+                <p class="text-sm font-bold text-slate-700">Name: <span class="inline-block w-48 border-b border-slate-400"></span></p>
+                <p class="text-sm font-bold text-slate-700">Date: <span class="inline-block w-48 border-b border-slate-400"></span></p>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 mb-8 text-sm text-slate-700 italic shadow-inner">
+            <strong>How your brain works:</strong> We do not store words in our brains like a dictionary list. Instead, we store them in "webs" connected to our memories, emotions, and other similar words. By building these connections today, you will remember these words much faster in the future!
+        </div>
+
+        <!-- Part 1: Semantic Word Webs -->
+        <section class="mb-10 avoid-break">
+            <h2 class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-widest border-b border-slate-200 pb-1">Part 1: Semantic Word Webs</h2>
+            <p class="text-sm text-slate-600 mb-6 italic">Look at the target word in the center box. Write four English words that your brain automatically associates with it (e.g., synonyms, feelings, places, or objects).</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Web 1 -->
+                <div class="bg-amber-50 p-5 rounded-2xl border border-amber-200 flex flex-col items-center shadow-sm">
+                    <div class="bg-amber-100 border-2 border-amber-400 text-amber-800 font-bold px-6 py-2 rounded-xl shadow-sm uppercase tracking-wider mb-6">
+                        COZY
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 w-full">
+                        <div class="bg-white/60 border border-amber-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-amber-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-amber-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-amber-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                    </div>
+                </div>
+
+                <!-- Web 2 -->
+                <div class="bg-rose-50 p-5 rounded-2xl border border-rose-200 flex flex-col items-center shadow-sm">
+                    <div class="bg-rose-100 border-2 border-rose-400 text-rose-800 font-bold px-6 py-2 rounded-xl shadow-sm uppercase tracking-wider mb-6">
+                        HOARD
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 w-full">
+                        <div class="bg-white/60 border border-rose-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-rose-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-rose-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-rose-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                    </div>
+                </div>
+
+                <!-- Web 3 -->
+                <div class="bg-indigo-50 p-5 rounded-2xl border border-indigo-200 flex flex-col items-center shadow-sm">
+                    <div class="bg-indigo-100 border-2 border-indigo-400 text-indigo-800 font-bold px-6 py-2 rounded-xl shadow-sm uppercase tracking-wider mb-6">
+                        RITUAL
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 w-full">
+                        <div class="bg-white/60 border border-indigo-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-indigo-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-indigo-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                        <div class="bg-white/60 border border-indigo-200 rounded-lg p-2 h-10 flex items-end justify-center"><span class="w-full border-b border-slate-400 block"></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 2: Rapid Fire -->
+        <section class="mb-10 avoid-break">
+            <h2 class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-widest border-b border-slate-200 pb-1">Part 2: Rapid Fire (The "First Word" Game)</h2>
+            <p class="text-sm text-slate-600 mb-4 italic">Psychologists use this test to see how minds are connected. Read the target word. You have 3 seconds to write down the <strong>very first English word</strong> that pops into your head. Don't overthink it!</p>
+            
+            <div class="grid grid-cols-2 gap-x-8 gap-y-4 bg-slate-50 p-6 rounded-lg border border-slate-200">
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">1. Belonging</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">4. Peaceful</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">2. Permanent</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">5. Security</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">3. Convenient</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+                <div class="flex justify-between items-end">
+                    <span class="font-bold text-slate-800 uppercase tracking-widest text-sm">6. Shelter</span>
+                    <span class="w-1/2 border-b border-slate-400 h-6"></span>
+                </div>
+            </div>
+            <p class="text-xs font-bold text-sky-600 mt-2 text-center uppercase tracking-widest"><i class="fa-solid fa-users"></i> Compare with your partner: Did you write any of the exact same words?</p>
+        </section>
+
+        <!-- Part 3: Collocation Connections -->
+        <section class="avoid-break">
+            <h2 class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-widest border-b border-slate-200 pb-1">Part 3: Collocation Connections</h2>
+            <p class="text-sm text-slate-600 mb-4 italic">A "collocation" is a group of words that naturally associate and go together (like "fast food", not "quick food"). Match the Unit 6 organizing verbs on the left with the nouns they naturally associate with on the right.</p>
+            
+            <div class="grid grid-cols-2 gap-4 max-w-2xl mx-auto">
+                <!-- Verbs -->
+                <div class="space-y-4 text-right pr-6 border-r-2 border-slate-300">
+                    <p class="font-bold text-slate-800 text-lg">1. Clear out <span class="text-slate-400 ml-2">_____</span></p>
+                    <p class="font-bold text-slate-800 text-lg">2. Put away <span class="text-slate-400 ml-2">_____</span></p>
+                    <p class="font-bold text-slate-800 text-lg">3. Sort <span class="text-slate-400 ml-2">_____</span></p>
+                    <p class="font-bold text-slate-800 text-lg">4. Give away <span class="text-slate-400 ml-2">_____</span></p>
+                </div>
+                <!-- Nouns -->
+                <div class="space-y-4 pl-4">
+                    <p class="text-slate-700 text-lg"><strong>A.</strong> the recycling into plastic and paper.</p>
+                    <p class="text-slate-700 text-lg"><strong>B.</strong> old clothes to a local charity.</p>
+                    <p class="text-slate-700 text-lg"><strong>C.</strong> the messy garage so we can park the car.</p>
+                    <p class="text-slate-700 text-lg"><strong>D.</strong> your clean laundry into the closet.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE BREAK FOR PRINTING -->
+        <div class="page-break mt-10"></div>
+
+        <!-- Part 4: Odd One Out -->
+        <section class="mb-10">
+            <h2 class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-widest border-b border-slate-200 pb-1 pt-4">Part 4: The Odd One Out (Literature & Poetry)</h2>
+            <p class="text-sm text-slate-600 mb-4 italic">Read the target word on the left. Three of the words in the brackets strongly associate with it. <strong>Circle the ONE word that does NOT belong.</strong> Explain your reasoning on the line below.</p>
+            
+            <div class="space-y-6">
+                <!-- Item 1 -->
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <p class="text-lg text-slate-800 mb-2">
+                        <span class="font-bold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-2 py-1 rounded mr-3">Narrative</span> 
+                        ( Story &nbsp;&nbsp;|&nbsp;&nbsp; Character &nbsp;&nbsp;|&nbsp;&nbsp; Rhyme &nbsp;&nbsp;|&nbsp;&nbsp; Plot )
+                    </p>
+                    <div class="flex items-center text-sm text-slate-600">
+                        <span class="mr-2 font-semibold">Reason:</span>
+                        <div class="write-line flex-grow"></div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <p class="text-lg text-slate-800 mb-2">
+                        <span class="font-bold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-2 py-1 rounded mr-3">Repetition</span> 
+                        ( Again &nbsp;&nbsp;|&nbsp;&nbsp; Silent &nbsp;&nbsp;|&nbsp;&nbsp; Pattern &nbsp;&nbsp;|&nbsp;&nbsp; Chorus )
+                    </p>
+                    <div class="flex items-center text-sm text-slate-600">
+                        <span class="mr-2 font-semibold">Reason:</span>
+                        <div class="write-line flex-grow"></div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <p class="text-lg text-slate-800 mb-2">
+                        <span class="font-bold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-2 py-1 rounded mr-3">Descriptive</span> 
+                        ( Details &nbsp;&nbsp;|&nbsp;&nbsp; Senses &nbsp;&nbsp;|&nbsp;&nbsp; Adjectives &nbsp;&nbsp;|&nbsp;&nbsp; Action )
+                    </p>
+                    <div class="flex items-center text-sm text-slate-600">
+                        <span class="mr-2 font-semibold">Reason:</span>
+                        <div class="write-line flex-grow"></div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                    <p class="text-lg text-slate-800 mb-2">
+                        <span class="font-bold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-2 py-1 rounded mr-3">Lyrical</span> 
+                        ( Musical &nbsp;&nbsp;|&nbsp;&nbsp; Emotional &nbsp;&nbsp;|&nbsp;&nbsp; Facts &nbsp;&nbsp;|&nbsp;&nbsp; Poetic )
+                    </p>
+                    <div class="flex items-center text-sm text-slate-600">
+                        <span class="mr-2 font-semibold">Reason:</span>
+                        <div class="write-line flex-grow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 5: Personal Application -->
+        <section class="avoid-break">
+            <h2 class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-widest border-b border-slate-200 pb-1">Part 5: The "Home" Association</h2>
+            <p class="text-sm text-slate-600 mb-4 italic">Apply the associations you just built to your own life. Answer in complete sentences.</p>
+            
+            <div class="space-y-6">
+                <div>
+                    <p class="font-semibold text-slate-800 mb-2">1. Look back at your word web for <strong class="text-amber-600">COZY</strong>. Describe a specific place in your house that feels cozy, using at least two of the words you wrote in your web.</p>
+                    <div class="write-line"></div>
+                    <div class="write-line"></div>
+                    <div class="write-line"></div>
+                </div>
+
+                <div>
+                    <p class="font-semibold text-slate-800 mb-2">2. Look at your word web for <strong class="text-indigo-600">RITUAL</strong> or <strong>TRADITION</strong>. Describe a small ritual your family does together that makes you feel a sense of belonging.</p>
+                    <div class="write-line"></div>
+                    <div class="write-line"></div>
+                    <div class="write-line"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- TEACHER ANSWER KEY -->
+    <div class="page-break bg-slate-800 p-8 shadow-lg rounded-xl border border-slate-700 mt-10 text-white">
+        <h2 class="text-2xl font-bold uppercase tracking-widest text-sky-400 mb-6 border-b border-slate-600 pb-2">Teacher Answer Key & Guide</h2>
+
+        <div class="space-y-6 text-sm">
+            <div>
+                <h3 class="font-bold text-amber-300 mb-2 text-base">Part 1 & 2: Word Webs & Rapid Fire</h3>
+                <p class="text-slate-300 italic mb-2">There are no strict "correct" answers here, as these are psychological associations. However, monitor students for logical semantic links.</p>
+                <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                    <li><strong>Cozy:</strong> warm, blanket, winter, tea, comfortable, safe, fire.</li>
+                    <li><strong>Hoard:</strong> keep, secret, junk, mess, boxes, hide, collect.</li>
+                    <li><strong>Ritual:</strong> habit, morning, tradition, repeat, culture, ceremony.</li>
+                </ul>
+            </div>
+
+            <div class="border-t border-slate-600 pt-4">
+                <h3 class="font-bold text-emerald-300 mb-2 text-base">Part 3: Collocation Connections</h3>
+                <ul class="space-y-1 text-slate-300 font-medium">
+                    <li>1. Clear out -> <strong class="text-white">C</strong> (the messy garage)</li>
+                    <li>2. Put away -> <strong class="text-white">D</strong> (your clean laundry)</li>
+                    <li>3. Sort -> <strong class="text-white">A</strong> (the recycling)</li>
+                    <li>4. Give away -> <strong class="text-white">B</strong> (old clothes)</li>
+                </ul>
+            </div>
+
+            <div class="border-t border-slate-600 pt-4">
+                <h3 class="font-bold text-rose-300 mb-2 text-base">Part 4: Odd One Out</h3>
+                <ul class="space-y-3 text-slate-300">
+                    <li><strong>1. Narrative:</strong> <span class="bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded font-bold">Rhyme</span>. <em>Reason:</em> A narrative focuses on the plot, story, and characters (like a novel), while rhyme is a structural sound device usually used in poetry.</li>
+                    <li><strong>2. Repetition:</strong> <span class="bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded font-bold">Silent</span>. <em>Reason:</em> Repetition requires doing or saying something again (like a pattern or chorus), so it cannot be silent.</li>
+                    <li><strong>3. Descriptive:</strong> <span class="bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded font-bold">Action</span>. <em>Reason:</em> Descriptive writing pauses the action to focus on details, adjectives, and the five senses.</li>
+                    <li><strong>4. Lyrical:</strong> <span class="bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded font-bold">Facts</span>. <em>Reason:</em> Lyrical writing is poetic, musical, and highly emotional, rather than being based on cold, hard facts.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
